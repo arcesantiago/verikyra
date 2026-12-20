@@ -1,0 +1,35 @@
+# Secretos y claves: nunca se suben (secrets and keys: never committed)
+.env*
+!.env.example
+*.skey
+*.key
+*.pem
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+*.egg-info/
+
+# Rust
+target/
+
+# Node
+node_modules/
+.next/
+npm-debug.log*
+
+# Aiken
+build/
+
+# Sistema y editores (OS and editors)
+.DS_Store
+Thumbs.db
+.idea/
+
+# Ajustes locales de Claude Code (Claude Code local settings)
+.claude/settings.local.json
